@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Foodie - Home</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <div class="filter">
+        <section id="buy-now"></section>
+      </div>
+      <img src="foodie.png" alt="foodie-logo" class="logo" />
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="acceuil.html">Acceuil</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <aside id="user-icons">
+        <img src="user.png" alt="user-icon" />
+        <div class="relative">
+          <img
+            src="shopping-cart.png"
+            alt="shopping-cart-icon"
+            id="cart-toggle"
+          />
+          <span id="cart-badge" class="absolute text-center w-6 h-6 top-[-16px] left-[10px] bg-red-500 text-gray-950 rounded-full">0</span>
+        </div>
+      </aside>
+    </header>
+    <main>
+      <!--main content-->
+      <div class="bg-[url(./banner-bg.jpg)] bg-cover bg-center bg-no-repeat min-h-[400px]">
+        <section class="flex justify-around items-center py-[100px] px-[50px]">
+          <div class="max-w-[500px]">
+            <h1 class="text-6xl font-bold uppercase">
+              just come to <span class="text-lime-700">foodie & order</span>
+            </h1>
+            <p class="text-base text-Zinc-900 capitalize">
+              here you will find all the best food quality and pure food. Order
+              now to satisfy your hunger pangs.
+            </p>
+            <div class="flex gap-[2px] mt-[20px]">
+              <button class="rounded-[20px] bg-[#4d7c27] border-[2px] border-[#4d7c2a] text-white cursor-pointer px-[5px] py-[2.5px] text-[16px] w-[160px] transition-all duration-300 ease btn1">
+                Order now
+              </button>
+              <button class="rounded-[20px] bg-white border-2 border-[#4d7c2a] text-[#4d7c2a] cursor-pointer px-5 py-2.5 text-[16px] w-[160px] transition-all duration-300 ease btn2">
+                explore more
+              </button>
+            </div>
+          </div>
+          <div class="relative w-[500px] h-auto">
+            <img
+              src="banner.png"
+              alt="Delicious food"
+              class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-2"
+            />
+          </div>
+        </section>
+      </div>
+    </main>
+    <section class="Why">
+      <div class="text-center flex flex-col items-center flex-wrap px-[400px] py-[20px]">
+        <h2 class="text-[2.5rem] font-semibold">Why to choose Us</h2>
+        <p class="text-[16px] text-[#777] mt-[10px]">
+          We offer, high-quality meals made with love, ensuring great taste,
+          convenience, and a delightful dining experience every time
+        </p>
+      </div>
+      <div class="flex items-center justify-center px-[100px] py-[50px] gap-[15px] flex-wrap">
+        <div class="text-center w-[350px] h-[240px] border-2 border-[rgba(226,226,226,0.516)] flex flex-col items-center gap-[18px] shadow-md rounded-[10px] transition-all duration-300 ease box">
+          <img src="check.svg" alt="Easy to order" class="w-[50px] h-[50px] mt-[20px] p-[15px] bg-[#4e7c2a2d] rounded-full" />
+          <h3 class="text-[1.1rem] font-semibold">Easy To Order</h3>
+          <p  class="text-[15px] text-[#777] px-[15px]">
+            Order your favorite meals in just a few clicks with our simple and
+            user-friendly platform.
+          </p>
+        </div>
+        <div class="text-center w-[350px] h-[240px] border-2 border-[rgba(226,226,226,0.516)] flex flex-col items-center gap-[18px] shadow-md rounded-[10px] transition-all duration-300 ease box">
+          <img src="plus.svg" alt="+" class="w-[50px] h-[50px] mt-[20px] p-[15px] bg-[#4e7c2a2d] rounded-full" />
+          <h3 class="text-[1.1rem] font-semibold">Fastest Delivery</h3>
+          <p class="text-[15px] text-[#777] px-[15px]">
+            Enjoy hot fresh food your doorstep with our super-fast and reliable
+            Delivery service
+          </p>
+        </div>
+        <div class="text-center w-[350px] h-[240px] border-2 border-[rgba(226,226,226,0.516)] flex flex-col items-center gap-[18px] shadow-md rounded-[10px] transition-all duration-300 ease box">
+          <img src="quality.svg" alt="quality" class="w-[50px] h-[50px] mt-[20px] p-[15px] bg-[#4e7c2a2d] rounded-full" />
+          <h3 class="text-[1.1rem] font-semibold">Best Quality</h3>
+          <p class="text-[15px] text-[#777] px-[15px]">
+            We use only the finest ingredients to bring you delicious, healthy,
+            and high-quality meals every time.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="popular">
+      <div class="flex flex-wrap justify-center items-center gap-[30px] px-[100px] py-[50px]">
+        <div class="text-center flex flex-col items-center flex-wrap px-[400px] py-[20px]">
+          <h2 class="text-[2.5rem] font-semibold">Popular Menu</h2>
+          <p class="text-[16px] text-[#777] mt-[10px]">
+            Discover our most popular dishes, loved by our customers for their
+            delicious flavors and quality ingredients.
+          </p>
+        </div>
+        <div class="category">
+          <div class="items active" id="default">All-items</div>
+          <div class="items" id="burger">Burger</div>
+          <div class="items" id="pasta">Pasta</div>
+          <div class="items" id="sandwich">Sandwich</div>
+          <div class="items" id="thali">thali</div>
+          <div class="items" id="fast-food">fast food</div>
+        </div>
+        <div class="item"></div>
+      </div>
+    </section>
+    <div id="cart-sidebar" class="fixed top-0 right-[-400px] w-[400px] h-full bg-white shadow-lg transition-[right] duration-300 ease p-5 z-[2000] text-[#1a1a1a] overflow-y-auto">
+      <button id="close-cart"  class="bg-transparent border-none text-[24px] float-right cursor-pointer">x</button>
+      <h2>Your Cart</h2>
+      <div id="cart-content" class="mt-[40px] relative"></div>
+    </div>
+
+    <footer>
+      <div class="footer-container">
+        <!-- Column 1: Logo & About -->
+        <div class="footer-column">
+          <img src="foodie.png" alt="Foodie Logo" class="logo" />
+          <p>
+            Delivering the best quality food with love. Fresh ingredients, bold
+            flavors, and fast service.
+          </p>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="acceuil.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact Info -->
+        <div class="footer-column contact-info">
+          <h3>Contact Us</h3>
+          <p>
+            <i class="fas fa-map-marker-alt"></i> 123 Foodie Street, Flavor Town
+          </p>
+          <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+          <p><i class="fas fa-envelope"></i> hello@foodie.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025 Foodie. All rights reserved. Made with
+          <i class="fas fa-heart" style="color: #ff0000"></i> by You
+        </p>
+      </div>
+    </footer>
+    <!-- CART SIDEBAR -->
+
+    <script src="script.js"></script>
+  </body>
+</html>

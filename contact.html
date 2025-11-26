@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Foodie - Home</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <img src="foodie.png" alt="foodie-logo" class="logo" />
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="acceuil.html">Acceuil</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <aside id="user-icons">
+        <img src="user.png" alt="user-icon" />
+        <div class="shopping-cart">
+          <img
+            src="shopping-cart.png"
+            alt="shopping-cart-icon"
+            id="cart-toggle"
+            class="relative"
+          />
+          <span
+            class="cart-badge absolute text-center w-6 h-6 top-[30px] right-[90px] bg-red-500 text-gray-950 rounded-full"
+            id="cart-badge"
+            >0</span
+          >
+        </div>
+      </aside>
+    </header>
+    <main>
+      <!--main content-->
+      <section class="contact-section container">
+        <div class="left">
+          <h2>Get in Touch</h2>
+          <p>
+            We'd love to hear from you! Whether it's a question, feedback, or
+            reservation.
+          </p>
+
+          <div class="informations">
+            <p>
+              <i class="fa-solid fa-location-dot"></i> <strong>Address</strong
+              ><br />
+              123 Foodie Street, Flavor Town, FT 12345
+            </p>
+
+            <p>
+              <i class="fa-solid fa-phone"></i> <strong>Phone</strong><br />
+              +1 (555) 123-4567
+            </p>
+
+            <p>
+              <i class="fa-solid fa-envelope"></i> <strong>Email</strong><br />
+              hello@foodie.com
+            </p>
+
+            <p>
+              <i class="fa-solid fa-clock"></i> <strong>Hours</strong><br />
+              Mon-Sat: 11:00 AM - 10:00 PM<br />
+              Sunday: 12:00 PM - 9:00 PM
+            </p>
+          </div>
+        </div>
+
+        <div class="right">
+          <h2>Send us a Message</h2>
+
+          <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="John Doe" required />
+
+            <label>Email Address</label>
+            <input type="email" placeholder="john@example.com" required />
+
+            <label>Message</label>
+            <textarea
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+
+            <button type="submit" class="btn">SEND MESSAGE</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="map container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24156.67236414122!2d-73.9944994!3d40.7488174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259af18e79697%3A0xcea90c0c0d5857a1!2sEmpire%20State%20Building!5e0!3m2!1sfr!2stn!4v1700000000000"
+          width="100%"
+          height="350"
+          style="border: 0"
+          allowfullscreen
+          loading="lazy"
+        >
+        </iframe>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-container">
+        <!-- Column 1: Logo & About -->
+        <div class="footer-column">
+          <img src="foodie.png" alt="Foodie Logo" class="logo" />
+          <p>
+            Delivering the best quality food with love. Fresh ingredients, bold
+            flavors, and fast service.
+          </p>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="acceuil.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact Info -->
+        <div class="footer-column contact-info">
+          <h3>Contact Us</h3>
+          <p>
+            <i class="fas fa-map-marker-alt"></i> 123 Foodie Street, Flavor Town
+          </p>
+          <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+          <p><i class="fas fa-envelope"></i> hello@foodie.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025 Foodie. All rights reserved. Made with
+          <i class="fas fa-heart" style="color: #ff0000"></i> by You
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
